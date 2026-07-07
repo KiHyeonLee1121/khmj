@@ -1,0 +1,20 @@
+:root {
+  --background: #f8f7f3;
+  --primary: #e66b7a;
+  --secondary: #5d7ea8;
+  --text: #24201d;
+  --muted-text: #746d67;
+  --card: #ffffff;
+  --border: #ebe4dc;
+  --bubble-mine: #e66b7a;
+  --bubble-other: #eef1f4;
+  --calendar-accent: #e66b7a;
+}
+
+* {
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    box-shadow 180ms ease;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "기현 민주",
+  "short_name": "기현민주",
+  "description": "기현과 민주만 쓰는 커플 전용 PWA",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8f7f3",
+  "theme_color": "#e66b7a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
